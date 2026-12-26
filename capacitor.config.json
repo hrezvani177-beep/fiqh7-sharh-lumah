@@ -1,0 +1,8 @@
+{
+  "appId": "com.rezvani.fiqh7",
+  "appName": "شرح لمعه — فقه ۷",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
